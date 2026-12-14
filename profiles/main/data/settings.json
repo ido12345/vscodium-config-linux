@@ -6,7 +6,6 @@
     "hexeditor.showDecodedText": true,
     "hexeditor.defaultEndianness": "little",
     "hexeditor.inspectorType": "aside",
-    "python.defaultInterpreterPath": "/usr/bin/python.exe",
     "editor.maxTokenizationLineLength": 200000,
     "[typescriptreact]": {
         "editor.defaultFormatter": "vscode.typescript-language-features"
@@ -14,7 +13,7 @@
     "git.confirmSync": false,
     "git.autofetch": true,
     "[c]": {
-        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        "editor.defaultFormatter": "xaver.clang-format",
     },
     "[cpp]": {
         "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
@@ -58,7 +57,7 @@
     "editor.inlayHints.enabled": "offUnlessPressed",
     "clangd.arguments": [
         "--header-insertion=never",
-        "--query-driver=/usr/bin/gcc.exe",
+        "--query-driver=/usr/bin/gcc",
     ],
     "clangd.fallbackFlags": [
         "-ferror-limit=0"
@@ -73,7 +72,7 @@
     "telemetry.feedback.enabled": false,
     "workbench.startupEditor": "none",
     "terminal.integrated.scrollback": 10000,
-    "clangd.path": "/usr/bin/clangd.exe",
+    "clangd.path": "/usr/bin/clangd",
     "clangd.checkUpdates": true,
     "diffEditor.renderSideBySide": true,
     "terminal.integrated.allowedLinkSchemes": [
